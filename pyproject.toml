@@ -9,7 +9,7 @@ description = "Convert Moroccan Darija between Arabizi (3la slama) and Arabic sc
 readme = "README.md"
 license = {text = "MIT"}
 authors = [{name = "Youssef EL KEBOUS (Yeentech)"}]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 keywords = ["darija", "arabizi", "moroccan-arabic", "transliteration", "arabic", "nlp", "morocco"]
 classifiers = [
     "Programming Language :: Python :: 3",

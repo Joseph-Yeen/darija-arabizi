@@ -35,7 +35,7 @@ Millions of Moroccans write Darija with Latin letters and digits (`3` = ع, `7` 
 - **Both directions**: Arabic script to Arabizi too, with your style (`ch`, `sh` or `x` for ش, `9` or `q` for ق).
 - **Keeps what should stay Latin**: French and tech words (`merci`, `wifi`), links, `@mentions`, `#hashtags` and numbers.
 - **Subtitles ready**: converts `.srt` files and leaves the timing lines alone.
-- **Zero dependencies**, pure Python 3.9+, one small file of words you can extend.
+- **Zero dependencies**, pure Python 3.10+, one small file of words you can extend.
 
 ## Install
 
